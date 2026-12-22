@@ -1,0 +1,25 @@
+{
+  "name": "Clinic Flawless AS",
+  "short_name": "Clinic",
+  "description": "Clinic Flawless AS er en klinikk for skjønnhetspleie i Sandnes. Ring oss eller send en e-post for å høre mer om behandlingene.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#5a2d45",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
